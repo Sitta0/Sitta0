@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!--# 💫 About Me:
+# 💫 About Me:
 Profissional com foco em Ciência de Dados e automação de processos, com experiência em Python e análise de dados. Possuo perfil analítico e orientado a resultados, buscando transformar dados em insights para apoiar a tomada de decisão, especialmente no contexto financeiro.
 
 
@@ -17,4 +17,4 @@ Profissional com foco em Ciência de Dados e automação de processos, com exper
 ---
 [![](https://komarev.com/ghpvc/?username=Sitta0&icon=2&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in )
